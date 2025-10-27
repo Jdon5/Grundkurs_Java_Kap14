@@ -20,3 +20,9 @@ Kleinbuchstaben gewandelt werden und dann jeder Buchstabe durch seine
 Positionsnummer im Alphabet ersetzt wird. Umlaute wie ä sowie ß sollen wie ae
 bzw. ss behandelt werden. Alle Zeichen, die keine Buchstaben sind, sollen
 ignoriert werden.
+
+Aufgabe 4
+Schreiben Sie eine Methode, die testet, ob eine Zeichenkette ein Palindrom ist. Ein
+Palindrom ist eine Zeichenkette, die vorwärts und rückwärts gelesen dasselbe
+ergibt. Groß- und Kleinschreibung, Satzzeichen und Leerzeichen sollen nicht
+berücksichtigt werden.
