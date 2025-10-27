@@ -11,3 +11,12 @@ Auffüllzeichen hinzu, bis der String die vorgegebene Länge erreicht hat. Imple
 mentieren Sie die beiden Methoden:
 public static String padStart(String str, int length, char pad) und
 public static String padEnd(String str, int length, char pad)
+
+Aufgabe 3
+Implementieren Sie die Methode
+public static String encode(String text) ,
+die einen beliebigen Text verschlüsselt, indem zunächst alle Großbuchstaben in
+Kleinbuchstaben gewandelt werden und dann jeder Buchstabe durch seine
+Positionsnummer im Alphabet ersetzt wird. Umlaute wie ä sowie ß sollen wie ae
+bzw. ss behandelt werden. Alle Zeichen, die keine Buchstaben sind, sollen
+ignoriert werden.
